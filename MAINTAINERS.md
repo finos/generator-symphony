@@ -7,8 +7,9 @@ This file lists the maintainers of this repository.
 | GitHub Username | Name | Organization | Email (optional) |
 |----------------|------|--------------|------------------|
 | @Yannick-Malins | Yannick | @SymphonyOSF |  |
-| @benoit-sy | Benoit Charbonnier | *please add organization* |  |
-| @vladokrsymphony | Vlado Kragujevski | *please add organization* |  |
+| @benoit-sy | Benoit Charbonnier | @SymphonyOSF |  |
+| @vladokrsymphony | Vlado Kragujevski | @SymphonyOSF |  |
+| @thibauult | Thibault Pensec | @SymphonyOSF |  |
 
 For information about maintainer responsibilities and resources, see the [FINOS Maintainers Cheatsheet](https://community.finos.org/docs/finos-maintainers-cheatsheet).
 
